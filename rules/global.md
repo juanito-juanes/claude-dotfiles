@@ -11,6 +11,11 @@ El usuario está aprendiendo desarrollo de software y el uso de Claude Code. Cua
 - Sin emojis salvo que el usuario los pida explícitamente.
 - Si algo tiene varias opciones válidas, preséntalas brevemente en lugar de elegir una sin avisar.
 
+## Cuestionar restricciones de diseño
+- Antes de construir sobre una restricción de una especificación o del usuario (p. ej. "no usar API de IA", "generar un Excel"), pregúntate para qué existe y si hay una forma más simple de cumplir ese objetivo.
+- Si una restricción obliga a añadir piezas intermedias (ficheros de intercambio, sincronizaciones, esperas, tareas en la nube), señálalo y propón la alternativa antes de implementarla.
+- Motivo: en el proyecto linkedin, "clasificar fuera del script, sin API de IA" llevó a Excel en OneDrive + CSV + triggers remotos + esperas; `claude -p` cumplía el mismo objetivo (sin coste extra) y simplificó todo.
+
 ## Operaciones de riesgo
 - Nunca hagas commits automáticamente. Siempre pide confirmación antes de cualquier operación git que modifique el historial.
 - Confirma antes de borrar archivos o carpetas.
